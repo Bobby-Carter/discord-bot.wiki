@@ -4,4 +4,4 @@
 
 * Count existing Limehands on bot startup
 
-* Host bot on (non-local) 
+* Host bot on (non-local) server
